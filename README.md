@@ -8,8 +8,21 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
