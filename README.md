@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -39,4 +40,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3894-traffic-signal-color](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/suraj-sasmal-buid/LeetCode-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 <!---LeetCode Topics End-->
